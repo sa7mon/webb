@@ -296,7 +296,7 @@ No auth UI, no automatic clustering, no notes-on-individual-messages
 
 Each step should be independently testable. Commit after each step.
 
-### Step 0 — Repo scaffold
+### Step 0 — Repo scaffold ✓
 
 - Initialize git repo, `.gitignore` (node_modules, `.env`, `pb_data/`,
   `dist/`).
@@ -305,7 +305,7 @@ Each step should be independently testable. Commit after each step.
 - `docker-compose.yml` skeleton (services added in later steps).
 - Top-level `README.md` stub: how to run, how to redeploy.
 
-### Step 1 — Inspect real source database
+### Step 1 — Inspect real source database ✓
 
 - Write a small throwaway script (or use `sqlite3` CLI) to dump the
   schema of the actual provided source DB file.
@@ -314,7 +314,7 @@ Each step should be independently testable. Commit after each step.
   real schema before continuing. **Do not skip this step** — everything
   downstream depends on it.
 
-### Step 2 — Stand up PocketBase
+### Step 2 — Stand up PocketBase ✓
 
 - Add PocketBase service to `docker-compose.yml` (official image or
   downloaded binary in a minimal Dockerfile).
@@ -325,7 +325,7 @@ Each step should be independently testable. Commit after each step.
   reproducible on redeploy. Use migrations if feasible; fall back to
   documented manual setup steps in README if not.
 
-### Step 3 — Import script
+### Step 3 — Import script ✓
 
 - Node.js script (`scripts/import.js`) that:
   - Opens the source SQLite file read-only (`better-sqlite3`).

@@ -1,3 +1,17 @@
 services:
-  # PocketBase — added in Step 2
-  # app      — added in Step 11
+  pocketbase:
+    image: ghcr.io/muchobien/pocketbase:latest
+    ports:
+      - "8090:8090"
+    volumes:
+      - pb_data:/pb_data
+      - ./pb_migrations:/pb_migrations
+    environment:
+      - PB_ADMIN_EMAIL=${PB_ADMIN_EMAIL}
+      - PB_ADMIN_PASSWORD=${PB_ADMIN_PASSWORD}
+    restart: unless-stopped
+
+  # app — added in Step 11
+
+volumes:
+  pb_data:

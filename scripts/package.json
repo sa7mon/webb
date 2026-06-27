@@ -1,0 +1,9 @@
+{
+  "name": "pager-import",
+  "type": "module",
+  "dependencies": {
+    "better-sqlite3": "^11.0.0",
+    "dotenv": "^16.0.0",
+    "pocketbase": "^0.25.0"
+  }
+}
